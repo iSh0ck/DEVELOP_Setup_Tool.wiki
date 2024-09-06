@@ -1,6 +1,6 @@
 # 🖥️ How to install
 ## 📥 How to download
-You can download the latest version of the software by following this link.
+You can download the latest version of the software by following this [link](https://github.com/iSh0ck/DEVELOP_Setup_Tool/releases).
 
 ## 👤 Administrator rights
 When using this program, please note that you must have administrator rights at runtime.
